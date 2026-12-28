@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@types/mocha": "10.0.10",
     "@types/node": "24.19.5",
     "knip": "^5.71.0",
